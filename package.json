@@ -1,0 +1,13 @@
+
+{
+  "name": "pl-zone-eventix",
+  "version": "1.0.0",
+  "description": "PL ZONE Eventix Discord Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
