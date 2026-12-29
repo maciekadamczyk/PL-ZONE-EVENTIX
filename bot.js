@@ -332,7 +332,7 @@ client.once(Events.ClientReady, async bot => {
   await bot.user.setPresence({
     status: "dnd",
     activities: [{
-      name: "eventy",
+      name: "👀 Oglądam eventy na PL ZONE",
       type: 3
     }]
   });
